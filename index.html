@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>百割プラス</title>
+<title>百割プラス｜百割計算・あまりのあるわり算の練習</title>
+<meta name="description" content="百割計算（わり算）やあまりのあるわり算を、1問ずつテンポよく解けるアプリ。たし算・ひき算・かけ算も選べ、問題数は10〜100問。タイムと新記録が残るので、くり返し練習に向いています。">
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; }
@@ -186,6 +187,19 @@
     .q-text { font-size: 40px; }
     .ans-box { width: 72px; height: 60px; font-size: 36px; }
   }
+  /* このアプリについて（最初の画面だけ） */
+  .about-app { width: 100%; max-width: 640px; margin: 16px auto 0; text-align: left; color: inherit;
+    border: 1px solid rgba(128,128,128,.45); border-radius: 12px; background: rgba(128,128,128,.10); }
+  .about-app summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 8px;
+    padding: 10px 14px; font-weight: bold; font-size: 16px; list-style: none; }
+  .about-app summary::-webkit-details-marker { display: none; }
+  .about-app summary::before { content: "▶"; font-size: .8em; transition: transform .15s; }
+  .about-app[open] summary::before { transform: rotate(90deg); }
+  .about-app summary:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; border-radius: 12px; }
+  .about-app dl { margin: 0; padding: 0 16px 14px; font-size: 15px; line-height: 1.7; }
+  .about-app dt { margin: 8px 0 0; font-weight: bold; }
+  .about-app dd { margin: 2px 0 0; padding: 0; }
+  #start .about-app { background: #fff; border-color: transparent; border-radius: 18px; max-width: 640px; }
 </style>
 </head>
 <body>
@@ -215,6 +229,14 @@
       <button class="btn primary" id="startBtn" type="button">スタート</button>
     </div>
   </div>
+    <details class="about-app">
+      <summary>このアプリについて</summary>
+      <dl>
+        <dt>どんなアプリ？</dt><dd>百割計算（わり算）やあまりのあるわり算を、1問ずつテンポよく解く練習アプリです。</dd>
+        <dt>使い方</dt><dd>モード・むずかしさ・問題数（10〜100問）を選んでスタート。タイムと新記録が残ります。</dd>
+        <dt>授業での使い方の例</dt><dd>わり算の定着や、九九の復習としてくり返し取り組むのに。</dd>
+      </dl>
+    </details>
 </section>
 
 <!-- カウントダウン -->
