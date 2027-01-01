@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>百割プラス｜百割計算・あまりのあるわり算の練習</title>
-<meta name="description" content="百割計算（わり算）やあまりのあるわり算を、1問ずつテンポよく解けるアプリ。たし算・ひき算・かけ算も選べ、問題数は10〜100問。タイムと新記録が残るので、くり返し練習に向いています。">
+<meta name="description" content="百割計算（わり算）やあまりのあるわり算を、1問ずつテンポよく解けるアプリ。たし算・ひき算・かけ算も選べ、問題数は10〜30問。タイムと新記録が残るので、くり返し練習に向いています。">
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; }
@@ -234,7 +234,7 @@
       <summary>このアプリについて</summary>
       <dl>
         <dt>どんなアプリ？</dt><dd>百割計算（わり算）やあまりのあるわり算を、1問ずつテンポよく解く練習アプリです。</dd>
-        <dt>使い方</dt><dd>モード・むずかしさ・問題数（10〜100問）を選んでスタート。タイムと新記録が残ります。</dd>
+        <dt>使い方</dt><dd>モード・むずかしさ・問題数（10〜30問）を選んでスタート。タイムと新記録が残ります。</dd>
         <dt>授業での使い方の例</dt><dd>わり算の定着や、九九の復習としてくり返し取り組むのに。</dd>
       </dl>
     </details>
@@ -310,7 +310,7 @@ const LEVELS = [
   { id: 'normal', label: 'ふつう' },
   { id: 'hard', label: 'むずかしい' }
 ];
-const COUNTS = [10, 20, 30, 40, 50, 100];
+const COUNTS = [10, 20, 30];
 const MARK_MS = 300;          // 〇×を出す長さ
 const KEY_SETTINGS = 'hyakuwariplus.settings';
 const KEY_BEST = 'hyakuwariplus.best';
